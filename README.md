@@ -47,3 +47,17 @@ before storing data across versions.
 
 - [GraniteDB](https://github.com/relspeek-com/granitedb) provides the graph model and Go query API.
 - [GraniteDB Server](https://github.com/relspeek-com/granitedb-server) exposes the graph over HTTP.
+
+
+## License
+
+GraniteDB is dual-licensed:
+
+- **Open source:** [GNU Affero General Public License v3.0 only](LICENSE) (AGPL-3.0-only) – free to use, modify and share, including commercially, as long as you comply with the AGPL.
+- **Commercial:** for proprietary applications, embedding, white-label use or managed services without the AGPL obligations, a commercial license is available from Relspeek – see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+
+Official paid support and SLA are provided by Relspeek: **support@relspeek.eu**.
+
+Details and FAQ: [LICENSING.md](LICENSING.md) · Contributing (CLA required): [CONTRIBUTING.md](CONTRIBUTING.md) · Trademarks: [TRADEMARKS.md](TRADEMARKS.md)
+
+Copyright © 2024-2026 Relspeek and GraniteDB contributors.
