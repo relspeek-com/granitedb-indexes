@@ -53,7 +53,7 @@ before storing data across versions.
 
 GraniteDB is dual-licensed:
 
-- **Open source:** [GNU Affero General Public License v3.0 only](LICENSE) (AGPL-3.0-only) – free to use, modify and share, including commercially, as long as you comply with the AGPL.
+- **Open source:** [GNU Affero General Public License v3.0 only](LICENSING.md) (AGPL-3.0-only) – free to use, modify and share, including commercially, as long as you comply with the AGPL.
 - **Commercial:** for proprietary applications, embedding, white-label use or managed services without the AGPL obligations, a commercial license is available from Relspeek – see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 
 Official paid support and SLA are provided by Relspeek: **support@relspeek.eu**.
